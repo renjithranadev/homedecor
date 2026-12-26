@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Home Decor | Bespoke Curtains & Interiors • Alappuzha</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="top-announcement">
+    Complimentary Home Measurement & Fabric Consultation Across Alappuzha • Call or WhatsApp +91 98473 64948
+  </div>
+
+  <header class="navbar">
+    <div class="logo">HOME DECOR <span>ALAPPUZHA</span></div>
+    <nav>
+      <a href="#collection">Collection</a>
+      <a href="#services">Bespoke Process</a>
+      <a href="#contact">Showroom</a>
+      <button id="cart-btn" class="cart-toggle">Basket (<span id="cart-count">0</span>)</button>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-inner">
+      <div class="hero-text">
+        <span class="eyebrow">★ 5.0 Rated • 569+ Happy Homes in Kerala</span>
+        <h1>Drapery & Soft Furnishings Crafted for Calm Living</h1>
+        <p>Custom-tailored curtains, architectural blinds, and tactile fabrics designed to elevate modern homes and villas in Alappuzha.</p>
+        <div class="hero-actions">
+          <a href="#collection" class="btn-primary">Explore Collection</a>
+          <button type="button" onclick="openWhatsApp('Hi Home Decor Alappuzha, I would like to book a free home measurement.')" class="btn-outline">Book Free Measurement</button>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="images/curtain1.jpg" onerror="if(!this.dataset.tried){this.dataset.tried=1; this.src='curtain1.jpg';}" alt="Home Decor Alappuzha Showroom" />
+      </div>
+    </div>
+  </section>
+
+  <main id="collection" class="container">
+    <div class="section-header">
+      <span class="eyebrow">CURATED CATALOGUE</span>
+      <h2>Signature Curtains & Window Blinds</h2>
+      <p>Available in standard ready-to-hang sizes or custom-stitched to your exact window dimensions.</p>
+    </div>
+    <div id="product-grid" class="product-grid"></div>
+  </main>
+
+  <section id="services" class="services-section">
+    <div class="container">
+      <div class="section-header centered">
+        <span class="eyebrow">THE BESPOKE EXPERIENCE</span>
+        <h2>From Fabric Selection to Final Fitting</h2>
+      </div>
+      <div class="services-grid">
+        <div class="service-box">
+          <span class="step-num">01</span>
+          <h3>In-Home Fabric Consultation</h3>
+          <p>We bring curated swatch books straight to your home in Alappuzha so you can see textures in your own natural lighting.</p>
+        </div>
+        <div class="service-box">
+          <span class="step-num">02</span>
+          <h3>Precision Tailoring</h3>
+          <p>Ripple-fold, pinch-pleat, eyelet, and sheer layers crafted in our workshop with weighted hems for a clean architectural drape.</p>
+        </div>
+        <div class="service-box">
+          <span class="step-num">03</span>
+          <h3>Track & Rod Installation</h3>
+          <p>Seamless mounting of concealed ceiling tracks, motorized rails, and wooden poles by our installation specialists.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer id="contact" class="footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="footer-logo">HOME DECOR</div>
+        <p class="footer-tagline">Curtain Maker & Soft Furnishing Retailer</p>
+        <p>Thondankulangara, Thathampally,<br>Alappuzha, Kerala 688013, India</p>
+      </div>
+      <div>
+        <h4>Showroom Hours</h4>
+        <p>Monday – Sunday: Opens 10:00 AM</p>
+        <p>In-home visits available by appointment</p>
+      </div>
+      <div>
+        <h4>Direct Enquiries</h4>
+        <p>Phone: <a href="tel:+919847364948">+91 98473 64948</a></p>
+        <p>WhatsApp: <a href="#" onclick="openWhatsApp('Hi Home Decor Alappuzha, I have an enquiry.'); return false;">Chat on WhatsApp</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Slide-out Shopping Basket -->
+  <aside id="cart-drawer" class="cart-drawer hidden">
+    <div class="cart-header">
+      <h3>Your Selection</h3>
+      <button id="close-cart">&times;</button>
+    </div>
+    <div id="cart-items"></div>
+    <div class="cart-footer">
+      <p class="total-row">Estimated Total <strong>₹<span id="cart-total">0</span></strong></p>
+      <button id="checkout-btn" class="btn-primary full-width">Pay Online (UPI / Card)</button>
+      <button id="whatsapp-order-btn" class="btn-outline full-width">Send Order on WhatsApp</button>
+    </div>
+  </aside>
+
+  <!-- Floating WhatsApp Chat Button -->
+  <button type="button" onclick="openWhatsApp('Hi Home Decor Alappuzha, I would like to enquire about curtains & blinds.')" class="whatsapp-float" aria-label="Chat on WhatsApp">
+    <svg viewBox="0 0 32 32" width="22" height="22" fill="currentColor">
+      <path d="M16.004 3.2c-7.06 0-12.8 5.74-12.8 12.8 0 2.256.59 4.458 1.71 6.4L3.1 28.9l6.678-1.752a12.74 12.74 0 0 0 6.226 1.622h.006c7.058 0 12.798-5.74 12.798-12.8 0-3.42-1.332-6.636-3.75-9.054A12.716 12.716 0 0 0 16.004 3.2zm0 23.406h-.004a10.61 10.61 0 0 1-5.41-1.482l-.388-.23-3.964 1.04 1.058-3.864-.252-.402a10.585 10.585 0 0 1-1.626-5.668c0-5.862 4.77-10.632 10.636-10.632 2.84 0 5.51 1.106 7.516 3.114a10.562 10.562 0 0 1 3.116 7.522c0 5.864-4.772 10.602-10.682 10.602zm5.834-7.958c-.32-.16-1.892-.934-2.186-1.04-.292-.106-.506-.16-.72.16-.212.32-.826 1.04-1.012 1.254-.186.212-.372.24-.692.08-.32-.16-1.35-.498-2.572-1.588-.95-.848-1.592-1.894-1.778-2.214-.186-.32-.02-.494.14-.652.144-.144.32-.372.48-.56.16-.186.212-.32.32-.532.106-.214.054-.4-.026-.56-.08-.16-.72-1.734-.986-2.374-.26-.624-.524-.54-.72-.55l-.614-.01c-.212 0-.56.08-.852.4-.292.32-1.12 1.094-1.12 2.668s1.146 3.094 1.306 3.308c.16.212 2.256 3.444 5.466 4.83.764.33 1.36.526 1.824.674.766.244 1.464.21 2.016.126.614-.092 1.892-.774 2.158-1.52.266-.748.266-1.388.186-1.52-.08-.134-.292-.214-.612-.374z"/>
+    </svg>
+    <span>WhatsApp Us</span>
+  </button>
+
+  <script src="app.js"></script>
+</body>
+</html>
